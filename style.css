@@ -1,0 +1,53 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+}
+
+.grid {
+    width: 70%;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 10px;
+}
+
+.box {
+    border: 3px solid rgb(200, 194, 194);
+    border-radius: 10px;
+    height: 250px;
+    overflow: hidden;
+    position: relative;
+    background-color: gray;
+}
+
+.img-wrap {
+    filter: blur(3px);
+    width: 100%;
+    height: 150px;
+    transition-duration: 0.5s;
+    overflow: hidden;
+    position: relative;
+}
+
+.img-wrap:hover {
+    filter: blur(0);
+    transform: scale(1.15);
+}
+
+.overlay .img-wrap {
+    height: 100%;
+    position: relative;
+}
+
+.title {
+
+    position: absolute;
+    bottom: 0;
+    padding: 15px;
+    color: white;
+}
